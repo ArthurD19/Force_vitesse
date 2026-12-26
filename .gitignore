@@ -2,3 +2,6 @@
 .Rhistory
 .RData
 .Ruserdata
+
+# Mesures des sujets : pas dans le dépôt
+*.xlsx

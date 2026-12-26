@@ -9,3 +9,5 @@ TP du Master 1 DIGISPORT (2026) : établir le profil force-vitesse de deux sujet
 | Le profil puissance-vitesse | [`FV_profil_PV.pdf`](FV_profil_PV.pdf) |
 | La vitesse en régime stable | [`FV_vitesse_stable.pdf`](FV_vitesse_stable.pdf) |
 | La reproductibilité des mesures | [`FV_reproductibilite.pdf`](FV_reproductibilite.pdf) |
+
+Les fichiers de mesures (`.xlsx`) ne sont pas dans le dépôt : il faut les placer à côté du script pour le relancer.
